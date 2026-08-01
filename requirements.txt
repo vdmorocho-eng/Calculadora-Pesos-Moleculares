@@ -1,0 +1,12 @@
+streamlit
+molmass
+pandas
+numpy
+plotly
+py3Dmol
+periodictable
+openpyxl
+reportlab
+Pillow
+streamlit-option-menu
+streamlit-extras

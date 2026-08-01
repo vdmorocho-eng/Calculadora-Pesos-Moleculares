@@ -1,0 +1,22 @@
+{
+    "Agua": "H2O",
+    "Amoniaco": "NH3",
+    "Metano": "CH4",
+    "Dióxido de carbono": "CO2",
+    "Monóxido de carbono": "CO",
+    "Oxígeno": "O2",
+    "Nitrógeno": "N2",
+    "Ozono": "O3",
+    "Etanol": "C2H6O",
+    "Glucosa": "C6H12O6",
+    "Fructosa": "C6H12O6",
+    "Sacarosa": "C12H22O11",
+    "Ácido sulfúrico": "H2SO4",
+    "Ácido nítrico": "HNO3",
+    "Ácido clorhídrico": "HCl",
+    "Hidróxido de sodio": "NaOH",
+    "Cloruro de sodio": "NaCl",
+    "Carbonato de calcio": "CaCO3",
+    "Sulfato de cobre": "CuSO4",
+    "Permanganato de potasio": "KMnO4"
+}
